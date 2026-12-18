@@ -15,6 +15,7 @@ Larga experiência ligando operação, dado e conformidade. Meu padrão de traba
 - **[elasticidade-precos](https://github.com/Maujor71/elasticidade-precos)** — estudo metodológico de elasticidade-preço com dado simulado rotulado: por que OLS enviesa e só o instrumento recupera a verdade; CI verde a cada push.
 - **[interpretabilidade-shap](https://github.com/Maujor71/interpretabilidade-shap)** — estudo metodológico de SHAP com dado simulado rotulado e ficha de modelo: explicar a previsão não é provar a causa; CI verde a cada push.
 -  **[experimento-teste-ab](https://github.com/Maujor71/experimento-teste-ab)** — estudo metodológico de teste A/B com dado simulado rotulado: frequentista, bayesiano e bandit sobre o mesmo experimento; espiar o p-valor 20 vezes eleva o falso positivo para 23,6% e P(B melhor) = 90,3%; CI verde a cada push.
+-  **[sql-analitico](https://github.com/Maujor71/sql-analitico)** — SQL analítico com base simulada rotulada (3.000 clientes, 7.081 pedidos): seis consultas versionadas com CTEs e funções de janela — receita mensal, ranking, coorte, funil, RFM e canal/UF — conferidas contra pandas; retenção de 47,0% no mês 1 para 15,1% no mês 11, funil com 30,1% de visita a compra; CI verde a cada push.
 
 ## Stack
 
